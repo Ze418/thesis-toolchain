@@ -1,0 +1,59 @@
+{
+  "updated_on": "2026-10-13",
+  "learning_goal": "逐步学习 Docker 与 CI，并实际验证毕业论文工具链的工程化扩展",
+  "steps": [
+    {
+      "step": 1,
+      "topic": "登录 GitHub",
+      "status": "completed",
+      "evidence": "用户明确回复：已登录 GitHub",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 2,
+      "topic": "创建空的 GitHub 仓库",
+      "status": "completed",
+      "evidence": "用户提供新仓库网址；尚未独立检查仓库内容与可见性",
+      "repository_url": "https://github.com/Ze418/thesis-toolchain",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 3,
+      "topic": "打开 PowerShell 并确认项目目录与 Git",
+      "status": "completed",
+      "evidence": "用户提供 PowerShell 输出：目录为 thesis_reproduction；git version 2.47.0.windows.1",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 4,
+      "topic": "初始化本地 Git 仓库并查看状态",
+      "status": "completed",
+      "evidence": "用户提供 git init 成功与 git status 输出；发现 archives 未忽略，已补充 .gitignore",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 5,
+      "topic": "暂存项目文件并检查提交范围",
+      "status": "completed",
+      "evidence": "用户执行 git add；本地检查确认 2211 个文件已暂存。core.autocrlf=true，新增 .gitattributes 保护 original 的原始字节并重新暂存验证",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 6,
+      "topic": "检查 Git 提交身份",
+      "status": "completed",
+      "evidence": "用户确认身份已修正；已学习 user.name 与 user.email 的区别以及 --local 的作用",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 7,
+      "topic": "创建第一次本地提交并确认提交编号",
+      "status": "pending"
+    }
+  ],
+  "validation_status": {
+    "portable_checks": "此前运行：4 项通过，4 项 Linux 集成测试跳过",
+    "docker_run": "尚未实际运行",
+    "online_ci": "尚未实际运行"
+  }
+}

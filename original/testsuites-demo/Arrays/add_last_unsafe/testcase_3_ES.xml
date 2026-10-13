@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE testcase PUBLIC "+//IDN sosy-lab.org//DTD test-format testcase 1.0//EN" "https://sosy-lab.org/test-format/testcase-1.0.dtd">
+<testcase>
+<input type="int">1342177303</input>
+<input type="int">3466985980</input>
+<input type="int">2772418630</input>
+<input type="int">2284961785</input>
+<input type="int">2167431233</input>
+<input type="int">2437046414</input>
+<input type="int">3241148820</input>
+<input type="int">3253993479</input>
+<input type="int">3238531064</input>
+<input type="int">3073687032</input>
+<input type="int">3099574265</input>
+<input type="int">2218074106</input>
+<input type="int">3291594643</input>
+<input type="int">3224494375</input>
+<input type="int">3224493975</input>
+<input type="int">808468489</input>
+<input type="int">607125781</input>
+<input type="int">2246163977</input>
+<input type="int">2939011065</input>
+<input type="int">137477696</input>
+<input type="int">2217852425</input>
+<input type="int">608035072</input>
+<input type="int">2150654217</input>
+<input type="int">620740096</input>
+<input type="int">2165211131</input>
+<input type="int">2147820030</input>
+<input type="int">19988489</input>
+<input type="int">2281734136</input>
+<input type="int">2823750031</input>
+<input type="int">270647232</input>
+<input type="int">203669067</input>
+<input type="int">615987897</input>
+<input type="int">2151694391</input>
+<input type="int">422690313</input>
+<input type="int">490176520</input>
+<input type="int">30391800</input>
+<input type="int">3150921723</input>
+<input type="int">600783355</input>
+<input type="int">2705141769</input>
+<input type="int">469876291</input>
+<input type="int">3157327880</input>
+<input type="int">674348553</input>
+<input type="int">589283072</input>
+<input type="int">607239685</input>
+<input type="int">3767613883</input>
+<input type="int">3190931012</input>
+<input type="int">2150493639</input>
+<input type="int">2164326409</input>
+<input type="int">2149384448</input>
+<input type="int">2748252224</input>
+<input type="int">2687582619</input>
+<input type="int">0</input>
+</testcase>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE testcase PUBLIC "+//IDN sosy-lab.org//DTD test-format testcase 1.0//EN" "https://sosy-lab.org/test-format/testcase-1.0.dtd">
+<testcase>
+<input type="int">1073741829</input>
+<input type="int">643039480</input>
+<input type="int">2585395324</input>
+<input type="int">2924806082</input>
+<input type="int">2937810027</input>
+<input type="int">3226730621</input>
+<input type="int">2157183226</input>
+<input type="int">3728188363</input>
+<input type="int">46667010</input>
+<input type="int">1109937664</input>
+<input type="int">799575798</input>
+<input type="int">1339555716</input>
+<input type="int">1353187584</input>
+<input type="int">1578381050</input>
+<input type="int">1604888314</input>
+<input type="int">1119426808</input>
+<input type="int">531169275</input>
+<input type="int">1074018820</input>
+<input type="int">316145536</input>
+<input type="int">2139127424</input>
+<input type="int">1108615162</input>
+<input type="int">44564730</input>
+<input type="int">1118306388</input>
+<input type="int">314337018</input>
+<input type="int">118308542</input>
+<input type="int">2136473593</input>
+<input type="int">782779158</input>
+<input type="int">1118330372</input>
+<input type="int">257425402</input>
+<input type="int">44571898</input>
+<input type="int">50699000</input>
+<input type="int">1192494844</input>
+<input type="int">1195638956</input>
+<input type="int">1142171396</input>
+<input type="int">1125646320</input>
+<input type="int">50986880</input>
+<input type="int">56098688</input>
+<input type="int">1331167104</input>
+<input type="int">101711860</input>
+<input type="int">624426880</input>
+<input type="int">44594432</input>
+<input type="int">0</input>
+</testcase>

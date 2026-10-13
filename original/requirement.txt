@@ -1,0 +1,4 @@
+# Python dependencies for the Static + Dynamic Uninitialisation Fix Pipeline
+PyYAML>=6.0
+pandas>=2.0
+python-dotenv>=1.0.0

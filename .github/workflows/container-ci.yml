@@ -1,0 +1,35 @@
+name: Thesis toolchain container checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build Linux test environment
+        run: docker build --tag thesis-toolchain:ci .
+      - name: Run integration and failure-path checks
+        run: |
+          mkdir -p results
+          docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/results:/app/results" thesis-toolchain:ci
+      - name: Save logs and machine-readable report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: integration-results
+          path: results/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Package validated container
+        run: docker save thesis-toolchain:ci | gzip > thesis-toolchain-image.tar.gz
+      - name: Deliver container artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: thesis-toolchain-container
+          path: thesis-toolchain-image.tar.gz
+          retention-days: 7

@@ -1,0 +1,222 @@
+
+bench_root: "../sv-benchmarks/c"      # where the original benchmark repo lives
+run_dir:  "../fix_project"  
+toolchain_dir: "../toolchain"            # where randomizer/verifier live
+work_dir: "../work"                      # where outputs/logs are generated
+test_root: "../testsuites"
+keywords:
+  - coverage-conditions
+  - coverage-statements
+  - coverage-branches
+  - coverage-error-call
+
+
+categories:
+  Arrays:
+    subfolders:
+      - array-examples
+      - array-industry-pattern
+      - reducercommutativity
+      - array-tiling
+      - array-programs
+      - array-crafted
+      - array-multidimensional
+      - array-patterns
+      - array-cav19
+      - array-lopstr16
+      - array-fpi
+      - array-memsafety
+      - array-memsafety-realloc
+
+  Heap-Termination:
+    subfolders:
+      - termination-dietlibc/*.yml
+      - termination-memory-alloca/*.yml
+      - termination-memory-linkedlists/*.yml
+      - termination-15/*.yml
+      - termination-recursive-malloc/*.yml
+
+  BitVectors:
+    subfolders:
+      - bitvector
+      - bitvector-regression
+      - bitvector-loops
+
+  BitVectors-Termination:
+    subfolders:
+      - termination-bwb
+
+  Combinations:
+    subfolders:
+      - combinations
+
+  Concurrency:
+    subfolders:
+      - pthread
+      - pthread-atomic
+      - pthread-ext
+      - pthread-wmm
+      - pthread-lit
+      - ldv-races
+      - ldv-linux-3.14-races
+      - pthread-complex
+      - pthread-driver-races
+      - pthread-C-DAC
+      - pthread-divine
+      - pthread-nondet
+      - goblint-regression
+      - weaver
+      - pthread-deagle
+      - pthread-race-challenges
+      - pthread-memsafety
+      - libvsync
+      - pthread-theta
+
+
+
+  ControlFlow:
+    subfolders:
+      - ntdrivers-simplified
+      - openssl-simplified
+      - locks
+      - ntdrivers
+      - openssl
+      - memory-model
+      - unsignedintegeroverflow-sas23
+      - longjmp
+      - signedintegeroverflow-regression
+
+  ControlFlow-Termination:
+    subfolders:
+      - termination-crafted
+      - termination-crafted-lit
+      - termination-numeric
+      - termination-restricted-15
+      - termination-nla
+
+  ECA:
+    subfolders:
+      - eca-rers2012
+      - eca-rers2018
+      - psyco
+      - eca-programs
+
+  Floats:
+    subfolders:
+      - floats-cdfpl
+      - floats-cbmc-regression
+      - float-benchs
+      - floats-esbmc-regression
+      - float-newlib
+      - loop-floats-scientific-comp
+      - neural-networks
+      - floats-nonlinear
+
+  Fuzzle:
+    subfolders:
+      - fuzzle-programs
+
+  Hardness:
+    subfolders:
+      - hardness-nfm22
+
+  Hardware:
+    subfolders:
+      - "hardware-verification-array/btor2c-lazyMod."
+      - "hardware-verification-bv/btor2c-lazyMod."
+
+  Heap:
+    subfolders:
+      - ldv-regression
+      - list-ext-properties
+      - list-ext2-properties
+      - ldv-sets
+      - heap-data
+      - memsafety
+      - memsafety-ext
+      - memsafety-ext2
+      - memsafety-ext3
+      - memsafety-bftpd
+      - memory-alloca
+      - ldv-memsafety
+      - ldv-memsafety-bitfields
+
+  Loops:
+    subfolders:
+      - loops
+      - loop-acceleration
+      - loop-crafted
+      - loop-invgen
+      - loop-lit
+      - loop-new
+      - loop-industry-pattern
+      - loops-crafted-1
+      - loop-invariants
+      - loop-invariants64
+      - loop-simple
+      - loop-zilu
+      - nla-digbench
+      - nla-digbench-scaling
+  
+  LinkedLists:
+    subfolders:
+      - memsafety-broom
+      - heap-manipulation
+      - forester-heap
+      - list-properties
+      - ddv-machzwd
+      - list-simple
+      - list-ext3-properties
+
+  ProductLines:
+    subfolders:
+      - product-lines
+
+  Recursive:
+    subfolders:
+      - recursive
+      - recursive-simple
+      - recursive-with-pointer
+      - recursified_loop-crafted
+      - recursified_loop-invariants
+      - recursified_loop-simple
+      - recursified_nla-digbench
+
+  Sequentialized:
+    subfolders:
+      - systemc
+      - seq-mthreaded
+      - seq-mthreaded-reduced
+      - seq-pthread
+
+  SoftwareSystems-AWS-C-Common:
+    subfolders:
+      - aws-c-common
+
+  SoftwareSystems-BusyBox:
+    subfolders:
+      - busybox-1.22.0
+
+  SoftwareSystems-DeviceDriversLinux64:
+    subfolders:
+      - ldv-linux-3.0
+      - ldv-linux-3.4-simple
+      - ldv-linux-3.7.3
+      - ldv-commit-tester
+      - ldv-consumption
+      - ldv-linux-3.12-rc1
+      - ldv-linux-3.16-rc1
+      - ldv-validator-v0.6
+      - ldv-validator-v0.8
+      - ldv-linux-4.2-rc1
+      - ldv-linux-3.14
+      - ldv-challenges
+      - ldv-linux-4.0-rc1-mav
+
+  SoftwareSystems-SQLite:
+    subfolders:
+      - sqlite
+
+  SoftwareSystems-uthash:
+    subfolders:
+      - uthash-2.0.2
