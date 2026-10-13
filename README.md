@@ -2,6 +2,10 @@
 
 本项目基于 Zexin Li 的 2025 年 LMU 毕业论文公开附件，在 2026 年增加容器和 CI 配置。`original/` 保留 Zenodo 源码；新增文件属于后续工程化工作。
 
+## 最新验证状态（2026-10-13）
+
+首次在线 CI [运行 38419029228](https://github.com/Ze418/thesis-toolchain/actions/runs/38419029228) 已由用户确认 Success；下载报告已在本地检查，8 项测试通过、0 失败、0 错误、0 跳过。环境为 Python 3.12.3、GCC 13.3.0、Clang 18.1.3、Valgrind 3.22.0。两个在线产物已出现；本机 Docker 尚未运行，镜像下载后重新加载尚未验证。首次运行存在 upload-artifact@v4 的 Node20 弃用警告；现已将配置更新为官方使用 Node24 的 v7，更新后的在线运行尚待验证。以下“尚未运行”描述保留的是首次运行前的历史状态，应以上述最新状态为准。
+
 ## 已恢复的材料
 
 - 工具链 v1.1：[10.5281/zenodo.17408651](https://zenodo.org/records/17408651)。附件 `toolchain-v1.1.zip`，4,423,970 字节；Zenodo MD5 为 `45beb755047b4ef8e299b9c3192bfb13`，下载后已匹配。

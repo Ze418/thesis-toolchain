@@ -48,12 +48,50 @@
     {
       "step": 7,
       "topic": "创建第一次本地提交并确认提交编号",
-      "status": "pending"
+      "status": "completed",
+      "evidence": "用户提供 git log 输出：6e4cca2 (HEAD -> main) Recover thesis artifact and add container integration checks",
+      "commit": "6e4cca2",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 8,
+      "topic": "连接 GitHub 远程仓库并核对地址",
+      "status": "completed",
+      "evidence": "用户提供 git remote -v 输出：origin 的 fetch 与 push 均为 https://github.com/Ze418/thesis-toolchain.git",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 9,
+      "topic": "首次推送 main 分支到 GitHub",
+      "status": "completed",
+      "evidence": "用户提供推送成功输出：[new branch] main -> main；本地 main 已跟踪 origin/main",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 10,
+      "topic": "查看第一次 GitHub Actions 运行状态",
+      "status": "completed",
+      "evidence": "用户从运行 38419029228 的测试步骤提供汇总：mode=integration，tests=8，failures=0，errors=0，skipped=0，status=passed；尚未检查完整日志与任务最终结论",
+      "run_url": "https://github.com/Ze418/thesis-toolchain/actions/runs/38419029228",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 11,
+      "topic": "确认 CI 最终状态并下载测试报告",
+      "status": "completed",
+      "evidence": "用户确认总览 Success 且报告已解压；助手检查本地 summary、tests、commands、environment：8 项通过且无跳过，GCC/Clang 的预期 99 与 1 退出码得到验证；有 upload-artifact v4 的 Node20 弃用警告",
+      "date": "2026-10-13"
+    },
+    {
+      "step": 12,
+      "topic": "升级上传 Action 并通过第二次 CI 验证",
+      "status": "in_progress",
+      "evidence": "已根据官方 v7 action.yml 确认 node24，修改两处 upload-artifact 为 v7；尚未提交、推送或在线验证"
     }
   ],
   "validation_status": {
     "portable_checks": "此前运行：4 项通过，4 项 Linux 集成测试跳过",
-    "docker_run": "尚未实际运行",
-    "online_ci": "尚未实际运行"
+    "docker_run": "在线容器测试通过，下载报告已独立检查；本机 Docker 尚未运行",
+    "online_ci": "运行 38419029228：用户确认 Success，两个产物出现；本地报告独立检查 8 项通过、0 跳过。上传 Action 升级尚待第二次运行"
   }
 }
